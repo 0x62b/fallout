@@ -495,6 +495,8 @@ Rails.application.routes.draw do
   get "bulletin_board/events/:id.ics" => "bulletin_board#event_ics", as: :bulletin_board_event_ics, constraints: { id: /\d+/ }, defaults: { format: "ics" }
   get "bulletin_board/events/:id" => "bulletin_board#event", as: :bulletin_board_event
 
+  get "showcase" => "showcase#index", as: :showcase
+
   resource :profile, only: [ :show, :update ] do
     post :set_slack_photo, on: :member
     delete :custom_avatar, on: :member

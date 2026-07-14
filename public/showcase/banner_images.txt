@@ -1,0 +1,3 @@
+/fallOut.png
+/gold.png
+/sticker.png

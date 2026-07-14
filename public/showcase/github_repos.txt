@@ -1,0 +1,3 @@
+https://github.com/hackclub/fallout
+https://github.com/hackclub/onboard
+https://github.com/hackclub/sprig
